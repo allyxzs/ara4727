@@ -1,0 +1,33 @@
+{
+ "n": 4727,
+ "name": "Theatre Costume Chronicler",
+ "function": "theatre costume chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#fffffc",
+ "layout": "spotlight",
+ "port": 47270,
+ "defaults": [
+  34.0,
+  8.5,
+  3.0,
+  6.0
+ ],
+ "result": [
+  25.5,
+  4.25,
+  26.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (costumes)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M44 22 l16 12 16 -12 16 20 -14 8 v46 H42 V50 L28 42 Z\" fill=\"none\" stroke=\"#fffffc\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M42 72 h36\" stroke=\"#fffffc\" stroke-width=\"5\"/></svg>"
+}
