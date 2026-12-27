@@ -1,0 +1,10 @@
+name: ara4727
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Theatre Costume Chronicler — theatre costume chronicler with timeline, milestones, notes and retrospective (ARA 4727, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4727:
+    main: src/main.cr
